@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1 class="logo"><a href="index.html">KYON</a></h1>
+            <ul id="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="dark-mode-switch" id="dark-mode-toggle">
+                    <div class="switch-ball">☀️</div>
+                </div>
+                <div class="menu-toggle" id="menu-toggle">☰</div>
+            </div>
+        </nav>
+    </header>
+    <div class="menu-overlay" id="menu-overlay"></div>
+    <main class="projects">
+    <div class="hero3"><h1>Proyectos</h1></div>
+    <section class="projects-container">
+        <article class="project-card" data-project="1">
+            <div class="project-main">
+                <div class="project-img">
+                    <img src="images/kyonWeb.PNG" alt="Proyecto KYON">
+                </div>
+                <div class="project-content">
+                    <h2>KYON Portfolio</h2>
+                    <p>Portfolio con animaciones, modo oscuro y UI interactiva.</p>
+                    <div class="project-actions">
+                        <button class="project-btn">Leer más</button>
+                        <a href="https://github.com" target="_blank" class="github-btn">
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </article>
+        <div class="project-extra" data-project="1">
+            <div class="carousel">
+                <button class="carousel-prev">❮</button>
+                <div class="carousel-images">
+                    <img src="images/kyonWeb.PNG" alt="Imagen 1">
+                    <img src="images/kyonproyects.PNG" alt="Imagen 2">
+                    <img src="images/kyonservices8.PNG" alt="Imagen 3">
+                </div>
+                <button class="carousel-next">❯</button>
+            </div>
+            <div class="extra-text">
+                <p>
+                    Es un portfolio interactivo desarrollado únicamente con frontend (HTML, CSS y JavaScript).
+                    Incluye animaciones suaves, modo oscuro persistente, sistema de modales y un slider
+                    dinámico, entre otras cosas. Además de estar completamente optimizado para múltiples dispositivos.
+                    <br>Creado con el único propósito de almacenar en él los proyectos que vaya creando y poder 
+                    acceder a ellos de forma sencilla y visual.
+                </p>
+                <button class="close-btn">Leer menos</button>
+            </div>
+        </div>
+        <article class="project-card right" data-project="2">
+            <div class="project-main">
+                <div class="project-img">
+                    <img src="images/comingsoon.png" alt="Proyecto KYON">
+                </div>
+                <div class="project-content">
+                    <h2>Próximo proyecto</h2>
+                    <p>En construcción...</p>
+                    <div class="project-actions">
+                        <button class="project-btn">Leer más</button>
+                        <a href="https://github.com" target="_blank" class="github-btn">
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </article>
+        <div class="project-extra" data-project="2">
+            <p>Contenido extra...</p>
+            <button class="close-btn">Leer menos</button>
+        </div>
+    </section>
+            <a href="index.html" class="back-btn3">← Volver</a>
+            </main>
+        <div class="project-lightbox2" id="lightbox2">
+            <span class="lightbox2-close">✕</span>
+            <button class="lightbox2-prev">❮</button>
+            <img src="" alt="">
+            <button class="lightbox2-next">❯</button>
+        </div>
+    <footer>
+         <p>KYON Portfolio © created by MB (last update:26/03/2026)</p>
+    </footer>    
+    <div id="project-lightbox" class="project-lightbox">
+        <button class="lightbox-prev">❮</button>
+        <img id="lightbox-img" src="" alt="">
+        <button class="lightbox-next">❯</button>
+        <span class="lightbox-close">✕</span>
+    </div>
+    <div id="google_translate_element" style="display:none;"></div>
+
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <div class="lang-switcher" id="lang-switcher">
+        <div class="lang-current" id="lang-btn">
+            <img id="current-flag" src="https://flagcdn.com/w20/es.png" />
+            <span id="current-lang"></span>
+        </div>
+        <div class="lang-dropdown" id="lang-menu">
+            <div data-lang="es"><img src="https://flagcdn.com/w20/es.png"></div>
+            <div data-lang="en"><img src="https://flagcdn.com/w20/gb.png"></div>
+            <div data-lang="fr"><img src="https://flagcdn.com/w20/fr.png"></div>
+            <div data-lang="de"><img src="https://flagcdn.com/w20/de.png"></div>
+            <div data-lang="zh-CN"><img src="https://flagcdn.com/w20/cn.png"></div>
+        </div>
+    </div>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
